@@ -1,0 +1,14 @@
+media:
+  input: content/assets
+  output: /assets
+content:
+  - name: pages
+    label: Pages
+    type: collection
+    path: content/_pages
+    filename: "{primary}.md"
+    fields:
+      - name: title
+        type: string
+      - name: body
+        type: rich-text
